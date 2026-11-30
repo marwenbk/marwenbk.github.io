@@ -168,7 +168,7 @@ strong { color: var(--ink); font-weight: 650; }
 }
 .section-heading p { margin: 0; max-width: 46ch; font-size: 18px; }
 
-/* Live products */
+/* Products & consulting */
 .products { background: var(--surface); }
 .product {
   display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
@@ -179,6 +179,7 @@ strong { color: var(--ink); font-weight: 650; }
 .product-caisse { --tint: #f8eae4; }
 .product-mizen { --tint: #e1eff5; }
 .product-colinha { --tint: #e2f1e6; }
+.product-transimatique { --tint: #e7ebf0; }
 .product:nth-of-type(even) .product-media { order: 2; }
 .product:last-child { padding-bottom: 0; }
 .product-media { margin: 0; padding: clamp(18px, 3.6vw, 44px); background: var(--tint); border-radius: var(--radius-panel); }
