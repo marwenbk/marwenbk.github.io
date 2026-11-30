@@ -3,30 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0f1d2e">
+  <meta name="theme-color" content="#f7f8fb">
   <title>Marwen Ben Khemis — Product &amp; Software Engineer</title>
-  <meta name="description" content="Marwen Ben Khemis, product and software engineer. Explore caisse.tn, Mizen, Colinha, and Transimatique's workflow consulting for transit and logistics teams.">
+  <meta name="description" content="Marwen Ben Khemis, product and software engineer. Explore real product screens and case studies from retail, customs, and logistics software.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Marwen Ben Khemis — Product &amp; Software Engineer">
-  <meta property="og:description" content="Live products caisse.tn, Mizen and Colinha, plus case studies: Karta, a customs platform that processed USD 30M in cumulative case value, and caisse.tn, a POS and retail operations platform that has handled 20M transactions.">
+  <meta property="og:description" content="From discovery to production. See the products, workflows, and results behind caisse.tn, Karta, Mizen, Colinha, and Transimatique.">
   <meta property="og:url" content="https://marwenbk.github.io/">
-  <meta property="og:image" content="https://marwenbk.github.io/og.jpg?v=20261130">
+  <meta property="og:image" content="https://marwenbk.github.io/og.jpg?v=20261130-4">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Marwen Ben Khemis — Product &amp; Software Engineer">
   <meta name="twitter:description" content="Business and user discovery, product decisions, architecture and hands-on delivery. Expert Flutter/Dart, with Python and TypeScript backends.">
-  <meta name="twitter:image" content="https://marwenbk.github.io/og.jpg?v=20261130">
+  <meta name="twitter:image" content="https://marwenbk.github.io/og.jpg?v=20261130-4">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=20261130-3">
+  <link rel="stylesheet" href="style.css?v=20261130-4">
+  <script src="gallery.js?v=20261130-4" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top">Marwen Ben Khemis</a>
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">MB</span> Marwen Ben Khemis</a>
       <nav aria-label="Primary navigation">
         <a href="#products">Projects</a>
         <a href="#work">Case studies</a>
@@ -39,132 +40,117 @@
   <main id="main">
     <section class="hero container" id="top" aria-labelledby="hero-title">
       <div class="hero-text">
-        <h1 id="hero-title"><span class="hero-name">Marwen Ben Khemis</span> Product &amp; Software Engineer</h1>
-        <p class="hero-lede">I work with business leaders and users to understand the problem, decide what to build, and design the product and its architecture. I stay hands-on through implementation, release, rollout and production support.</p>
-        <p class="hero-focus"><strong>Expert Flutter/Dart</strong> with six years of professional experience. Backend work in <strong>Python and TypeScript</strong>.</p>
+        <p class="hero-kicker">Product &amp; software engineer</p>
+        <h1 id="hero-title">Marwen <span>Ben Khemis</span></h1>
+        <p class="hero-lede">I work with the people who run an operation to decide what to build, then stay hands-on through launch and production support.</p>
+        <p class="hero-focus">Flutter &amp; Dart · Python · TypeScript</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#products">See my work</a>
-          <a class="button button-secondary" href="mailto:marwanbk2000@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="button button-primary" href="#products">Explore the work</a>
+          <a class="button button-secondary" href="mailto:marwanbk2000@gmail.com">Email me</a>
         </div>
-        <dl class="hero-impact" aria-label="Selected impact">
-          <div><dt><a href="#karta">Karta</a></dt><dd><strong>USD 30M</strong> cumulative customs case value processed through the platform.</dd></div>
-          <div><dt><a href="#caisse-case">caisse.tn</a></dt><dd><strong>20M transactions</strong> handled by the POS and retail operations platform.</dd></div>
-        </dl>
       </div>
 
-      <div class="hero-stage" aria-label="Three products I built, live today">
-        <figure class="frame frame-browser stage-caisse">
-          <div class="frame-bar" aria-hidden="true"><span class="frame-url">caisse.tn</span></div>
-          <img src="assets/caisse-sales-analytics.webp" width="1178" height="641" alt="The caisse.tn sales analytics page showing how checkout volume changed over the course of a day.">
-        </figure>
-        <figure class="frame frame-browser stage-mizen">
-          <div class="frame-bar" aria-hidden="true"><span class="frame-url">mizen.tn</span></div>
-          <img src="assets/mizen-hero.jpg" width="1600" height="911" alt="The mizen.tn home page: Your scale. New powers. A shop scale with a tablet mounted above it.">
-        </figure>
-        <figure class="frame frame-phone stage-colinha">
-          <img src="assets/colinha-en.jpg" width="780" height="1328" alt="Colinha on an iPhone: a green CPF card with a barcode, filled with sample data.">
-        </figure>
-        <p class="stage-note">Live today: <a href="#caisse">caisse.tn</a>, <a href="#mizen">mizen.tn</a> and <a href="#colinha">colinha.xyz</a></p>
-      </div>
+      <figure class="hero-visual">
+        <img src="assets/caisse-terminal.webp" width="624" height="548" alt="A touchscreen till running the caisse.tn café checkout interface." fetchpriority="high">
+        <figcaption><span class="hero-product-name"><strong>caisse.tn</strong><span>Point of sale for Tunisian shops</span></span><a href="#caisse">View project</a></figcaption>
+      </figure>
+
+      <dl class="hero-impact" aria-label="Results from products I built">
+        <div><dt><a href="#caisse-case">caisse.tn</a></dt><dd><strong>20M</strong><span>transactions handled</span></dd></div>
+        <div><dt><a href="#karta">Karta</a></dt><dd><strong>USD 30M</strong><span>in cumulative customs case value processed</span></dd></div>
+      </dl>
     </section>
 
     <section class="products section-space" id="products" aria-labelledby="products-title">
       <div class="container">
         <div class="section-heading">
-          <h2 id="products-title">Products &amp; consulting</h2>
-          <p>Software products in use and workflow consulting for transit and logistics teams.</p>
+          <h2 id="products-title">Selected projects</h2>
+          <p>Software built around checkout, weighing, identity, and the day-to-day work of logistics teams.</p>
         </div>
 
-        <article class="product product-caisse" id="caisse" aria-labelledby="caisse-title">
-          <div class="product-media caisse-showcase">
-            <a class="caisse-preview" href="https://caisse-site-preview.marwanbk2000.workers.dev/fr" target="_blank" rel="noopener" aria-labelledby="caisse-preview-label">
-              <div class="frame frame-browser">
-                <div class="frame-bar" aria-hidden="true"><span class="frame-url">caisse.tn</span></div>
-                <img src="assets/caisse-website-fr.webp" width="1320" height="715" loading="lazy" alt="The French caisse.tn homepage showing the café checkout interface on a touchscreen till.">
-              </div>
-              <span id="caisse-preview-label">Open French website preview</span>
-            </a>
-            <div class="caisse-demo-grid">
-              <figure>
-                <video class="frame" width="1280" height="700" controls playsinline preload="metadata" poster="assets/caisse-cafe-checkout.webp" aria-describedby="caisse-demo-caption">
-                  <source src="assets/caisse-cafe-checkout.mp4" type="video/mp4">
-                  <a href="assets/caisse-cafe-checkout.mp4">Download the café checkout demo</a>
-                </video>
-                <figcaption id="caisse-demo-caption">Selecting a pistachio latte at the till.</figcaption>
+        <article class="product-feature" id="caisse" aria-labelledby="caisse-title">
+          <div class="feature-copy">
+            <p class="project-type">Retail software · Tunisia</p>
+            <h3 id="caisse-title">caisse.tn</h3>
+            <p class="product-kind">An offline-capable point of sale and back office for small shops.</p>
+            <p>I built the Flutter checkout, customer display, and merchant tools. Cashiers can scan items, sell by weight, and keep working through a network outage. Owners use the web back office to manage stock and track sales.</p>
+            <p class="product-stack">Flutter · Dart · TypeScript · PostgreSQL · Nuxt</p>
+            <div class="product-links">
+              <a href="https://caisse.tn/en" target="_blank" rel="noopener">Visit caisse.tn</a>
+              <a href="https://caisse-site-preview.marwanbk2000.workers.dev/fr" target="_blank" rel="noopener">French website preview</a>
+              <a href="#caisse-case">Read the case study</a>
+            </div>
+          </div>
+
+          <div class="project-gallery" data-gallery>
+            <div class="slide-controls" data-slide-tabs role="tablist" aria-label="caisse.tn screenshots" hidden>
+              <button type="button" role="tab" id="checkout-tab" aria-controls="checkout-slide" aria-selected="true">Checkout</button>
+              <button type="button" role="tab" id="analytics-tab" aria-controls="analytics-slide" aria-selected="false" tabindex="-1">Sales analytics</button>
+              <button type="button" role="tab" id="website-tab" aria-controls="website-slide" aria-selected="false" tabindex="-1">Website</button>
+            </div>
+            <div class="slide-panels">
+              <figure class="slide" id="checkout-slide">
+                <a href="assets/caisse-checkout-still.webp" aria-label="Open full-size checkout screenshot">
+                  <img src="assets/caisse-checkout-still.webp" width="1280" height="700" loading="lazy" alt="The café till with a pistachio latte in the basket and the order total visible.">
+                </a>
+                <figcaption>Cashier checkout with a pistachio latte in the basket.</figcaption>
               </figure>
-              <figure>
-                <a class="frame" href="assets/caisse-sales-analytics.webp" aria-label="Open full-size caisse.tn sales analytics screenshot">
-                  <img src="assets/caisse-sales-analytics.webp" width="1178" height="641" loading="lazy" alt="The French Ventes &amp; Revenus page, with an intraday sales chart that peaks in the late afternoon.">
+              <figure class="slide" id="analytics-slide">
+                <a href="assets/caisse-sales-analytics.webp" aria-label="Open full-size sales analytics screenshot">
+                  <img src="assets/caisse-sales-analytics.webp" width="1178" height="641" loading="lazy" alt="The live sales analytics page showing an intraday sales peak in the late afternoon.">
                 </a>
                 <figcaption>Live sales analytics with merchant details and totals hidden.</figcaption>
               </figure>
+              <figure class="slide" id="website-slide">
+                <a href="assets/caisse-website-fr.webp" aria-label="Open full-size French website screenshot">
+                  <img src="assets/caisse-website-fr.webp" width="1320" height="715" loading="lazy" alt="The French caisse.tn homepage with a touchscreen till running café checkout.">
+                </a>
+                <figcaption>The French homepage showing the checkout on a touchscreen till.</figcaption>
+              </figure>
             </div>
-          </div>
-          <div class="product-text">
-            <h3 id="caisse-title">caisse.tn</h3>
-            <p class="product-kind">Point-of-sale software for small shops in Tunisia</p>
-            <p>caisse.tn is the successor to Makhbazti, my bakery ERP and production-planning product, and it has handled 20 million transactions. The software is free for shops, and the site also sells touchscreen tills that arrive set up and ready to sell.</p>
-            <p>At the counter, cashiers scan barcodes, sell by the piece or by weight, park a basket and come back to it, and keep selling when the internet drops. Owners import their catalogue from Excel, compare sales by period, product or cashier, and run several shops from one account.</p>
-            <h4>What I built</h4>
-            <p>The Flutter POS that runs on Android, Windows and Linux tills, the customer-facing display, the TypeScript and PostgreSQL backend, and the web back office, in Tunisian Arabic, French and English.</p>
-            <p class="product-stack">Flutter, Dart, TypeScript, Node.js, PostgreSQL, Nuxt</p>
-            <p class="product-links"><a href="https://caisse.tn/en" target="_blank" rel="noopener">Visit caisse.tn <span aria-hidden="true">↗</span></a><a href="#caisse-case">Read the case study</a></p>
           </div>
         </article>
 
-        <article class="product product-mizen" id="mizen" aria-labelledby="mizen-title">
-          <figure class="product-media">
-            <div class="frame frame-browser">
-              <div class="frame-bar" aria-hidden="true"><span class="frame-url">mizen.tn</span></div>
-              <img src="assets/mizen-weigh.jpg" width="1600" height="1000" loading="lazy" alt="A section of mizen.tn titled You weigh. The tablet above the scale shows the weight from the scale, products sold by the kilo and a checkout button.">
+        <div class="project-grid">
+          <article class="project-card project-mizen" id="mizen" aria-labelledby="mizen-title">
+            <figure class="project-media">
+              <img src="assets/mizen-weigh.jpg" width="1600" height="1000" loading="lazy" alt="A Mizen tablet mounted above a shop scale. It shows the weight and the products sold by the kilo.">
+            </figure>
+            <div class="project-copy">
+              <p class="project-type">Retail hardware integration</p>
+              <h3 id="mizen-title">Mizen</h3>
+              <p>I built the Dart integration that reads a Dibal or Suprema scale and passes the weight into the sale, either at the scale or at the caisse.tn till.</p>
+              <div class="product-links"><a href="https://mizen.tn/en/" target="_blank" rel="noopener">Visit mizen.tn</a></div>
             </div>
-            <figcaption>From mizen.tn: the weight on the scale lands in the sale on the tablet.</figcaption>
-          </figure>
-          <div class="product-text">
-            <h3 id="mizen-title">Mizen</h3>
-            <p class="product-kind">Selling by weight, straight from the scale</p>
-            <p>Mizen connects a shop's electronic scale to a tablet. The weight goes straight into the sale and every sale is recorded, so nobody copies numbers by hand. Shops can keep the Dibal or Suprema scale they already have.</p>
-            <p>In a small shop, one person weighs and takes payment at the scale. With more staff, one person weighs and the ticket goes to the cashier's till as its own basket, with no paper slip in between.</p>
-            <h4>What I built</h4>
-            <p>The Dart package that reads weights from Dibal and Suprema scales over a serial (RS232) cable, the hand-off from the scale's tablet to the caisse.tn till, and the website, with its price configurator and quote requests, in Tunisian Arabic, French, English and Portuguese.</p>
-            <p class="product-stack">Flutter, Dart, RS232 serial, Cloudflare Workers</p>
-            <p class="product-links"><a href="https://mizen.tn/en/" target="_blank" rel="noopener">Visit mizen.tn <span aria-hidden="true">↗</span></a></p>
-          </div>
-        </article>
+          </article>
 
-        <article class="product product-colinha" id="colinha" aria-labelledby="colinha-title">
-          <figure class="product-media">
-            <div class="frame frame-phone">
-              <img src="assets/colinha-pt.jpg" width="780" height="1328" loading="lazy" alt="Colinha in Portuguese on an iPhone: a CPF card for Apple Wallet with sample data and a barcode.">
+          <article class="project-card project-colinha" id="colinha" aria-labelledby="colinha-title">
+            <figure class="project-media">
+              <img src="assets/colinha-en.jpg" width="780" height="1328" loading="lazy" alt="Colinha on an iPhone showing a sample CPF card ready for Apple Wallet.">
+            </figure>
+            <div class="project-copy">
+              <p class="project-type">Open source · Apple Wallet</p>
+              <h3 id="colinha-title">Colinha</h3>
+              <p>I built a browser app that turns everyday Brazilian details into Wallet passes on the phone. The signing service receives only a 32-byte fingerprint.</p>
+              <div class="product-links">
+                <a href="https://colinha.xyz/en/" target="_blank" rel="noopener">Open Colinha</a>
+                <a href="https://github.com/marwenbk/colinha" target="_blank" rel="noopener">Read the code</a>
+              </div>
             </div>
-            <figcaption>The CPF card in the Portuguese version, with sample data.</figcaption>
-          </figure>
-          <div class="product-text">
-            <h3 id="colinha-title">Colinha</h3>
-            <p class="product-kind">Brazilian ID numbers in Apple Wallet</p>
-            <p>In Brazil, shops and pharmacies ask for your CPF all the time. Colinha turns the numbers people keep in their notes (CPF, RG, address, Pix key) into Apple Wallet passes. It runs in Safari, with no account and nothing to install.</p>
-            <p>Apple only accepts signed passes, and the signing key can't live in a browser. So the page builds the pass on the phone and sends the server only a 32-byte fingerprint to sign. The server never sees a name, a CPF or the pass, and it keeps no logs.</p>
-            <h4>What I built</h4>
-            <p>All of it, on my own: the Svelte app, the signing service on Cloudflare, and end-to-end tests in WebKit with Playwright. The code is public.</p>
-            <p class="product-stack">Svelte, TypeScript, Cloudflare Workers, Playwright</p>
-            <p class="product-links"><a href="https://colinha.xyz/en/" target="_blank" rel="noopener">Open colinha.xyz <span aria-hidden="true">↗</span></a><a href="https://github.com/marwenbk/colinha" target="_blank" rel="noopener">Read the code <span aria-hidden="true">↗</span></a></p>
-          </div>
-        </article>
+          </article>
 
-        <article class="product product-transimatique" id="transimatique" aria-labelledby="transimatique-title">
-          <figure class="product-media">
-            <div class="frame frame-browser">
-              <div class="frame-bar" aria-hidden="true"><span class="frame-url">transimatique.ci</span></div>
-              <img src="assets/transimatique-home.webp" width="1360" height="960" loading="lazy" alt="Transimatique's French homepage with the headline “Faites plus. Avec moins de logiciels à gérer.” above an aerial view of a container terminal.">
+          <article class="project-card project-transimatique" id="transimatique" aria-labelledby="transimatique-title">
+            <figure class="project-media">
+              <img src="assets/transimatique-home.webp" width="1360" height="960" loading="lazy" alt="Transimatique’s French homepage above an aerial view of a container terminal.">
+            </figure>
+            <div class="project-copy">
+              <p class="project-type">Workflow consulting · Côte d’Ivoire</p>
+              <h3 id="transimatique-title">Transimatique</h3>
+              <p>Helping transit and logistics teams reduce duplicate data entry and manual follow-ups by simplifying workflows and connecting existing tools.</p>
+              <div class="product-links"><a href="https://transimatique.ci/" target="_blank" rel="noopener">Visit transimatique.ci</a></div>
             </div>
-          </figure>
-          <div class="product-text">
-            <h3 id="transimatique-title">Transimatique</h3>
-            <p class="product-kind">Workflow consulting for transit and logistics in Côte d’Ivoire</p>
-            <p>Transimatique starts with a real case and the tools the team already uses. The work focuses on removing duplicate data entry, connecting existing systems, and automating manual follow-ups.</p>
-            <p class="product-links"><a href="https://transimatique.ci/" target="_blank" rel="noopener">Visit transimatique.ci</a></p>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -185,6 +171,12 @@
             <div><dt>Customs cases processed</dt><dd>5,000+</dd></div>
             <div><dt>Work-days saved</dt><dd>60+</dd></div>
           </dl>
+          <ol class="case-flow" aria-label="How cases move through Karta">
+            <li>Document intake</li>
+            <li>Operator review</li>
+            <li>Declaration preparation</li>
+            <li>Case monitoring</li>
+          </ol>
           <div class="case-body">
             <div class="context-role">
               <section aria-labelledby="karta-context"><h4 id="karta-context">Context</h4><p>Teams worked across bills of lading, invoices, inconsistent packing lists and external customs systems. Preparing and monitoring a case meant extracting information, checking it across documents, correcting it and carrying it through multiple handoffs.</p></section>
@@ -240,7 +232,7 @@
           <li><p class="experience-date">May – Jul 2025</p><div><h3>Moojup</h3><p class="experience-role">IT Specialist (Flutter / Android), internship</p></div><p>Built a reusable Flutter integration for device functions, giving partner teams a Dart API for native Android capabilities.</p></li>
           <li><p class="experience-date">Jan – Jun 2023</p><div><h3>DataDoIt</h3><p class="experience-role">Data Analyst (Data Engineering), internship</p></div><p>Built a PostgreSQL warehouse and Python ETL pipelines from MongoDB, with Power BI reporting and CI/CD delivery.</p></li>
         </ol>
-        <div class="supporting-code"><p><strong>Supporting code example.</strong> Flutter POS printer plugin fork, with practical Android compatibility and BLE maintenance.</p><a href="https://github.com/marwenbk/flutter_pos_printer_platform" target="_blank" rel="noopener">View the code <span aria-hidden="true">↗</span></a></div>
+        <div class="supporting-code"><p><strong>Flutter POS printer plugin fork.</strong> Android compatibility and Bluetooth Low Energy maintenance.</p><a href="https://github.com/marwenbk/flutter_pos_printer_platform" target="_blank" rel="noopener">View the code</a></div>
       </div>
     </section>
 
@@ -249,16 +241,16 @@
         <div>
           <h2 id="contact-title">Get in touch</h2>
           <p>I'm open to senior Flutter, mobile, backend and product engineering roles.</p>
-          <a class="contact-email" href="mailto:marwanbk2000@gmail.com">marwanbk2000@gmail.com <span aria-hidden="true">↗</span></a>
+          <a class="contact-email" href="mailto:marwanbk2000@gmail.com">marwanbk2000@gmail.com</a>
         </div>
         <div class="contact-context">
           <p>Based in Florianópolis, Brazil.<br>I work in English and French, and I'm learning Portuguese.</p>
-          <p class="contact-links"><a href="https://www.linkedin.com/in/marwenbk/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/marwenbk" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></p>
+          <p class="contact-links"><a href="https://www.linkedin.com/in/marwenbk/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/marwenbk" target="_blank" rel="noopener">GitHub</a></p>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"><div class="container"><span>Marwen Ben Khemis, 2026</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="site-footer"><div class="container"><span>Marwen Ben Khemis, 2026</span><a href="#top">Back to top</a></div></footer>
 </body>
 </html>
