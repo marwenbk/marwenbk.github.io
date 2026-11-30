@@ -198,8 +198,6 @@ strong { color: var(--ink); font-weight: 650; }
 .caisse-demo-grid .frame { display: block; width: 100%; aspect-ratio: 1280 / 700; }
 .caisse-demo-grid video { height: auto; }
 .caisse-demo-grid figcaption { margin-top: 9px; }
-.caisse-dashboard { background: #17130a; }
-.caisse-dashboard img { width: 100%; height: 100%; object-fit: contain; }
 
 .product-text h3 {
   margin: 0; color: var(--ink);
